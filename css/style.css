@@ -310,3 +310,118 @@ body {
   color: #64748b;
 }
 
+/* =========================================================
+   Responsive Design (Question 1 - Part 3)
+   ========================================================= */
+
+/* Tablet View (<= 900px) */
+@media (max-width: 900px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .app-header,
+  .app-main {
+    padding: 22px 24px;
+  }
+
+  .task-form {
+    flex-wrap: wrap;
+  }
+
+  .form-group-title {
+    flex: 1 1 100%;
+  }
+
+  .form-group {
+    flex: 1 1 160px;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .task-info {
+    flex: 1 1 100%;
+  }
+}
+
+/* Mobile View (<= 640px) */
+@media (max-width: 640px) {
+  body {
+    padding: 12px 10px;
+  }
+
+  .app-header {
+    padding: 20px 18px;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .app-main {
+    padding: 20px 16px;
+    gap: 20px;
+  }
+
+  .task-form-section {
+    padding: 16px;
+  }
+
+  /* Stack form fields vertically on small screens */
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .form-group,
+  .form-group-title,
+  .form-group-action {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .btn-add {
+    width: 100%;
+  }
+
+  .task-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .filter-buttons {
+    width: 100%;
+  }
+
+  .btn-filter {
+    flex: 1;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .task-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .app-footer {
+    padding: 14px 16px;
+    font-size: 0.8rem;
+  }
+}
